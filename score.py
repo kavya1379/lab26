@@ -19,3 +19,5 @@ minimum = min(scores, key=eval)
 
 print("Sum of scores =", total)
 print("Average of scores =", average)
+print("Maximum score =", eval(maximum))
+print("Minimum score =", eval(minimum))
